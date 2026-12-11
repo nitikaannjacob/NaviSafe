@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #AEECFF;
+  --color-on-primary: #003641;
+  --color-primary-container: #00D8FF;
+  --color-on-primary-container: #005A6C;
+  --color-secondary: #B6C4FF;
+  --color-on-secondary: #05297A;
+  --color-secondary-container: #264191;
+  --color-on-secondary-container: #9DB2FF;
+  --color-tertiary: #FFDDA7;
+  --color-on-tertiary: #422D00;
+  --color-tertiary-container: #FEBA29;
+  --color-on-tertiary-container: #6D4C00;
+  --color-error: #FFB3AD;
+  --color-on-error: #68000A;
+  --color-error-container: #930013;
+  --color-on-error-container: #FFDAD7;
+  --color-error-bright: #DD3739;
+  --color-on-error-bright: #060606;
+  --color-background: #0C1322;
+  --color-on-background: #DCE2F8;
+  --color-surface: #0C1322;
+  --color-surface-dim: #0C1322;
+  --color-surface-bright: #32394A;
+  --color-surface-container-lowest: #070E1D;
+  --color-surface-container-low: #151B2B;
+  --color-surface-container: #191F2F;
+  --color-surface-container-high: #232A3A;
+  --color-surface-container-highest: #2E3545;
+  --color-on-surface: #DCE2F8;
+  --color-surface-variant: #3C494D;
+  --color-on-surface-variant: #BBC9CE;
+  --color-outline: #859398;
+  --color-outline-variant: #3C494D;
+  --color-inverse-surface: #DCE2F8;
+  --color-inverse-on-surface: #293041;
+  --color-inverse-primary: #00687B;
+  --color-gps: #4AE176;
+  --color-on-gps: #003915;
+  --color-gps-container: #005321;
+  --color-on-gps-container: #6BFF8F;
+  --color-dead-reckoning: #FFB690;
+  --color-on-dead-reckoning: #552100;
+  --color-dead-reckoning-container: #783200;
+  --color-on-dead-reckoning-container: #FFDBCA;
+  --color-fusion: #ADC6FF;
+  --color-on-fusion: #002E6A;
+  --color-fusion-container: #004395;
+  --color-on-fusion-container: #D8E2FF;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-title: "Space Grotesk", sans-serif;
+  --font-body: "Ubuntu", sans-serif;
+  --font-label: "Ubuntu", sans-serif;
+  --font-mono: "Space Mono", monospace;
+
+  --spacing-page-margin: 16px;
+}
+
+@utility text-display-lg {
+  font-size: 44px;
+  line-height: 48px;
+  letter-spacing: -0.5px;
+  font-weight: 700;
+}
+
+@utility text-display-lg-mobile {
+  font-size: 32px;
+  line-height: 36px;
+  letter-spacing: -0.25px;
+  font-weight: 700;
+}
+
+@utility text-headline-lg {
+  font-size: 36px;
+  line-height: 42px;
+  letter-spacing: -0.25px;
+  font-weight: 700;
+}
+
+@utility text-headline-lg-mobile {
+  font-size: 24px;
+  line-height: 30px;
+  letter-spacing: -0.2px;
+  font-weight: 700;
+}
+
+@utility text-headline-md {
+  font-size: 20px;
+  line-height: 26px;
+  letter-spacing: -0.1px;
+  font-weight: 600;
+}
+
+@utility text-title-lg {
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  font-weight: 600;
+}
+
+@utility text-title-md {
+  font-size: 16px;
+  line-height: 22px;
+  letter-spacing: 0px;
+  font-weight: 600;
+}
+
+@utility text-body-lg {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+@utility text-body-md {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+@utility text-label-lg {
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0.2px;
+  font-weight: 600;
+}
+
+@utility text-label-md {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.3px;
+  font-weight: 600;
+}
+
+@utility text-label-sm {
+  font-size: 11px;
+  line-height: 14px;
+  letter-spacing: 0.4px;
+  font-weight: 500;
+}
+
+@utility text-mono-md {
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+@utility text-mono-sm {
+  font-size: 11px;
+  line-height: 16px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+html, body {
+  font-family: "Ubuntu", sans-serif;
+  background-color: #070E1D;
+  color: #DCE2F8;
+}

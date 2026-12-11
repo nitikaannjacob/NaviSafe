@@ -1,0 +1,258 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NAVISAFE — Live Navigation</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="510f323f5769abdf===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#AEECFF',
+        'on-primary': '#003641',
+        'primary-container': '#00D8FF',
+        'on-primary-container': '#005A6C',
+        'secondary': '#B6C4FF',
+        'on-secondary': '#05297A',
+        'secondary-container': '#264191',
+        'on-secondary-container': '#9DB2FF',
+        'tertiary': '#FFDDA7',
+        'on-tertiary': '#422D00',
+        'tertiary-container': '#FEBA29',
+        'on-tertiary-container': '#6D4C00',
+        'error': '#FFB3AD',
+        'on-error': '#68000A',
+        'error-container': '#930013',
+        'on-error-container': '#FFDAD7',
+        'error-bright': '#DD3739',
+        'on-error-bright': '#060606',
+        'background': '#0C1322',
+        'on-background': '#DCE2F8',
+        'surface': '#0C1322',
+        'surface-dim': '#0C1322',
+        'surface-bright': '#32394A',
+        'surface-container-lowest': '#070E1D',
+        'surface-container-low': '#151B2B',
+        'surface-container': '#191F2F',
+        'surface-container-high': '#232A3A',
+        'surface-container-highest': '#2E3545',
+        'on-surface': '#DCE2F8',
+        'surface-variant': '#3C494D',
+        'on-surface-variant': '#BBC9CE',
+        'outline': '#859398',
+        'outline-variant': '#3C494D',
+        'inverse-surface': '#DCE2F8',
+        'inverse-on-surface': '#293041',
+        'inverse-primary': '#00687B',
+        'shadow': '#000000',
+        'scrim': '#000000',
+        'gps': '#4AE176',
+        'on-gps': '#003915',
+        'gps-container': '#005321',
+        'on-gps-container': '#6BFF8F',
+        'dead-reckoning': '#FFB690',
+        'on-dead-reckoning': '#552100',
+        'dead-reckoning-container': '#783200',
+        'on-dead-reckoning-container': '#FFDBCA',
+        'fusion': '#ADC6FF',
+        'on-fusion': '#002E6A',
+        'fusion-container': '#004395',
+        'on-fusion-container': '#D8E2FF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Ubuntu"', 'sans-serif'],
+        'label': ['"Ubuntu"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Space+Mono:wght@400;700&amp;family=Ubuntu:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-surface flex flex-col justify-between pb-20 relative">
+    <!-- Full-screen Interactive Map Canvas -->
+    <div class="relative flex-1 min-h-[620px] flex flex-col justify-between bg-surface-container-lowest overflow-hidden">
+      <svg class="absolute inset-0 w-full h-full" viewBox="0 0 390 680" fill="none" preserveAspectRatio="xMidYMid slice" aria-label="Full-screen live navigation map">
+        <rect width="390" height="680" fill="#070E1D"></rect>
+        <path d="M0 100H390M0 200H390M0 300H390M0 400H390M0 500H390M0 600H390M95 0V680M195 0V680M295 0V680" stroke="#151B2B" stroke-width="1"></path>
+        <!-- Highway & Intersections -->
+        <path d="M40 660L120 490L195 340L260 180L340 20" stroke="#191F2F" stroke-width="18" stroke-linecap="round"></path>
+        <path d="M-10 380L195 340L400 290" stroke="#191F2F" stroke-width="12" stroke-linecap="round"></path>
+        <!-- Travelled Route Polyline -->
+        <path d="M40 660L120 490L195 340" stroke="#00D8FF" stroke-width="5" stroke-linecap="round"></path>
+        <!-- Upcoming Route -->
+        <path d="M195 340L260 180L340 20" stroke="#264191" stroke-width="4" stroke-dasharray="8 6" stroke-linecap="round"></path>
+        <!-- Sensor Fusion Halo -->
+        <circle cx="195" cy="340" r="28" fill="#ADC6FF" fill-opacity="0.14" stroke="#ADC6FF" stroke-width="1.5"></circle>
+        <!-- Current Position Marker -->
+        <g transform="translate(195, 340) rotate(22)">
+          <path d="M0 -16L12 12L0 6L-12 12L0 -16Z" fill="#00D8FF" stroke="#FFFFFF" stroke-width="2"></path>
+        </g>
+      </svg>
+
+      <!-- Top Navigation Instruction & Mode Pill -->
+      <header class="relative z-10 p-page-margin flex flex-col gap-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <span data-component-id="badge-fusion" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-fusion-container text-on-fusion-container border border-fusion/40 shadow-md">
+            <span class="w-2 h-2 rounded-full bg-fusion" aria-hidden="true"></span>
+            <span data-design-text-token="label-md" class="text-label-md">SENSOR FUSION MODE</span>
+          </span>
+          <a href="../gps-signal-lost/GpsSignalLost.html" class="px-3 py-1.5 rounded-full bg-surface-container/95 border border-outline-variant text-dead-reckoning inline-flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true" data-original-icon="tunnel">circle</span>
+            <span data-design-text-token="label-sm" class="text-label-sm">Simulate Tunnel</span>
+          </a>
+        </div>
+
+        <!-- Direction & Distance Card -->
+        <div class="rounded-lg bg-surface-container/95 border border-outline-variant p-3.5 shadow-lg flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[28px]" aria-hidden="true">north_east</span>
+            </div>
+            <div>
+              <p data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Continue NH-44 North</p>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary tabular-nums">Heading 042° NE • Tunnel in 400 m</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Right Floating Controls (Compass + SOS) -->
+      <div class="relative z-10 px-page-margin flex justify-end">
+        <div class="flex flex-col gap-2">
+          <a href="../emergency-sos-confirmation/EmergencySosConfirmation.html" aria-label="Trigger Emergency SOS" class="w-12 h-12 rounded-full bg-error-bright text-on-error-bright flex items-center justify-center shadow-lg">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">sos</span>
+          </a>
+          <button type="button" aria-label="Recenter map" class="w-12 h-12 rounded-full bg-surface-container/95 border border-outline-variant text-primary flex items-center justify-center shadow-lg">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">my_location</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Bottom Telemetry & Small Sensor Status Panel -->
+      <section class="relative z-10 p-page-margin flex flex-col gap-2.5">
+        <!-- Speed, Distance, GPS Accuracy -->
+        <div class="rounded-lg bg-surface-container/95 border border-outline-variant p-3.5 shadow-lg grid grid-cols-3 gap-2 text-center">
+          <div>
+            <p data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-primary tabular-nums">68</p>
+            <p data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant">km/h</p>
+          </div>
+          <div class="border-x border-outline-variant">
+            <p data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface tabular-nums">14.2</p>
+            <p data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant">km travelled</p>
+          </div>
+          <div>
+            <p data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-gps tabular-nums">±5m</p>
+            <p data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant">GPS accuracy</p>
+          </div>
+        </div>
+
+        <!-- Compact 4-Sensor Status Panel -->
+        <div class="rounded-lg bg-surface-container-low/95 border border-outline-variant p-3 shadow-lg">
+          <div class="flex items-center justify-between mb-2">
+            <span data-design-text-token="label-md" class="text-label-md text-on-surface-variant">Active Sensor Fusion Telemetry</span>
+            <a href="../permissions-sensor-status/PermissionsSensorStatus.html" data-design-text-token="label-sm" class="text-label-sm text-primary">Diagnostics</a>
+          </div>
+          <div class="grid grid-cols-4 gap-2 text-center">
+            <div class="rounded-sm bg-surface-container p-1.5 border border-gps/30">
+              <p data-design-text-token="label-sm" class="text-label-sm text-on-surface">GPS</p>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-gps">OK</p>
+            </div>
+            <div class="rounded-sm bg-surface-container p-1.5 border border-primary/30">
+              <p data-design-text-token="label-sm" class="text-label-sm text-on-surface">Accel</p>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary">50Hz</p>
+            </div>
+            <div class="rounded-sm bg-surface-container p-1.5 border border-primary/30">
+              <p data-design-text-token="label-sm" class="text-label-sm text-on-surface">Gyro</p>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary">50Hz</p>
+            </div>
+            <div class="rounded-sm bg-surface-container p-1.5 border border-primary/30">
+              <p data-design-text-token="label-sm" class="text-label-sm text-on-surface">Mag</p>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary">Calib</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Consistent Driver Bottom Navigation Bar -->
+    <nav aria-label="Driver Navigation" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-surface-container-low border-t border-outline-variant px-2 py-1.5 grid grid-cols-4 gap-1 z-30">
+      <a href="../driver-dashboard/DriverDashboard.html" class="flex flex-col items-center justify-center py-1.5 rounded-md text-on-surface-variant hover:text-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">dashboard</span>
+        <span data-design-text-token="label-sm" class="text-label-sm">Dashboard</span>
+      </a>
+      <a href="../live-navigation/LiveNavigation.html" class="flex flex-col items-center justify-center py-1.5 rounded-md text-primary bg-surface-container-high">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">navigation</span>
+        <span data-design-text-token="label-sm" class="text-label-sm">Navigate</span>
+      </a>
+      <a href="../journey-history/JourneyHistory.html" class="flex flex-col items-center justify-center py-1.5 rounded-md text-on-surface-variant hover:text-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">history</span>
+        <span data-design-text-token="label-sm" class="text-label-sm">History</span>
+      </a>
+      <a href="../user-profile/UserProfile.html" class="flex flex-col items-center justify-center py-1.5 rounded-md text-on-surface-variant hover:text-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+        <span data-design-text-token="label-sm" class="text-label-sm">Profile</span>
+      </a>
+    </nav>
+  </div>
+
+
+</body></html>

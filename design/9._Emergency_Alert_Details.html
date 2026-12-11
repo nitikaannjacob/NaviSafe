@@ -1,0 +1,224 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NAVISAFE — Emergency Alert Details</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="510f323f5769abdf===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#AEECFF',
+        'on-primary': '#003641',
+        'primary-container': '#00D8FF',
+        'on-primary-container': '#005A6C',
+        'secondary': '#B6C4FF',
+        'on-secondary': '#05297A',
+        'secondary-container': '#264191',
+        'on-secondary-container': '#9DB2FF',
+        'tertiary': '#FFDDA7',
+        'on-tertiary': '#422D00',
+        'tertiary-container': '#FEBA29',
+        'on-tertiary-container': '#6D4C00',
+        'error': '#FFB3AD',
+        'on-error': '#68000A',
+        'error-container': '#930013',
+        'on-error-container': '#FFDAD7',
+        'error-bright': '#DD3739',
+        'on-error-bright': '#060606',
+        'background': '#0C1322',
+        'on-background': '#DCE2F8',
+        'surface': '#0C1322',
+        'surface-dim': '#0C1322',
+        'surface-bright': '#32394A',
+        'surface-container-lowest': '#070E1D',
+        'surface-container-low': '#151B2B',
+        'surface-container': '#191F2F',
+        'surface-container-high': '#232A3A',
+        'surface-container-highest': '#2E3545',
+        'on-surface': '#DCE2F8',
+        'surface-variant': '#3C494D',
+        'on-surface-variant': '#BBC9CE',
+        'outline': '#859398',
+        'outline-variant': '#3C494D',
+        'inverse-surface': '#DCE2F8',
+        'inverse-on-surface': '#293041',
+        'inverse-primary': '#00687B',
+        'shadow': '#000000',
+        'scrim': '#000000',
+        'gps': '#4AE176',
+        'on-gps': '#003915',
+        'gps-container': '#005321',
+        'on-gps-container': '#6BFF8F',
+        'dead-reckoning': '#FFB690',
+        'on-dead-reckoning': '#552100',
+        'dead-reckoning-container': '#783200',
+        'on-dead-reckoning-container': '#FFDBCA',
+        'fusion': '#ADC6FF',
+        'on-fusion': '#002E6A',
+        'fusion-container': '#004395',
+        'on-fusion-container': '#D8E2FF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Ubuntu"', 'sans-serif'],
+        'label': ['"Ubuntu"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Space+Mono:wght@400;700&amp;family=Ubuntu:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-surface flex flex-col justify-between pb-20">
+    <!-- Urgent Header -->
+    <header class="px-page-margin pt-4 pb-3 bg-error-container text-on-error-container border-b border-error/40 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <span class="material-symbols-outlined text-error text-[26px]" aria-hidden="true">sos</span>
+        <div>
+          <h1 data-design-text-token="title-lg" class="font-title text-title-lg">Vehicle Breakdown Reported</h1>
+          <p data-design-text-token="mono-sm" class="font-mono text-mono-sm opacity-90">Alert ID #NS-4829 • 14:23 IST</p>
+        </div>
+      </div>
+      <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" class="px-2.5 py-1 rounded-full bg-error-container text-on-error-container border border-error/40">
+        <span data-design-text-token="label-sm" class="text-label-sm">URGENT</span>
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col gap-3.5 px-page-margin pt-4">
+      <!-- Driver & Vehicle Card -->
+      <article class="rounded-lg bg-surface-container border border-outline-variant p-4 flex items-center gap-3.5">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBnVDUzbxNYicxdjSEZRGQS_okDN_929Ehfpxv42q82Wfj36XO7CGBoz_JHhRTdjRHvFEXCJyY77xp-W1GRkD2PXUdJag8pRZfoNqyn5INV-VB6sDRSyS9UmlO8t8QUZsOkP61ZH9caVSmBuQ-Ehz3rE0OdV0HjPyISPEudDkX5-DetXTK4okP13c9h6Ll7u1UWr8acIh0ZSEz5GSy1awxKTpOSty_emHWGywNatNfW4PyMDjsD" alt="Arjun Mehta" class="w-14 h-14 rounded-full object-cover border-2 border-error" data-stitch-original-src="49eba90a9a4345ce===../../images/avatar_driver.jpg">
+        <div class="flex-1">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Arjun Mehta</h2>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Tata Nexon EV • Midnight Navy</p>
+          <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary">KA-01-MJ-4829</p>
+        </div>
+      </article>
+
+      <!-- Telemetry Breakdown -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-surface-container border border-outline-variant p-4 flex flex-col gap-3">
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface pb-2 border-b border-outline-variant">Position &amp; Dead Reckoning Data</h3>
+
+        <div class="flex items-center justify-between gap-2">
+          <span data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Last Known GPS</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-gps tabular-nums">12.9716° N, 77.5946° E</span>
+        </div>
+        <div class="flex items-center justify-between gap-2">
+          <span data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Estimated Current</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dead-reckoning tabular-nums">12.9784° N, 77.6012° E</span>
+        </div>
+        <div class="flex items-center justify-between gap-2">
+          <span data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Last GPS Fix Time</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">14:22:08 IST (01m 24s ago)</span>
+        </div>
+        <div class="flex items-center justify-between gap-2">
+          <span data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Est. Uncertainty</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dead-reckoning tabular-nums">±42 m (Approximate)</span>
+        </div>
+        <div class="flex items-center justify-between gap-2">
+          <span data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Direction of Travel</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">042° NE</span>
+        </div>
+        <div class="flex items-center justify-between gap-2">
+          <span data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Dist. Since GPS Loss</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">1.14 km</span>
+        </div>
+      </article>
+
+      <!-- Action Buttons -->
+      <div class="flex flex-col gap-2.5 pt-1">
+        <a href="../emergency-location-map/EmergencyLocationMap.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full min-h-12 px-5 py-3 rounded-md bg-primary-container text-on-primary-container font-label inline-flex items-center justify-center gap-2">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">my_location</span>
+          <span data-design-text-token="label-lg" class="text-label-lg">View Estimated Location</span>
+        </a>
+        <div class="grid grid-cols-2 gap-2.5">
+          <a href="../emergency-location-map/EmergencyLocationMap.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="min-h-[48px] px-4 py-3 rounded-md bg-surface-container-high border border-outline-variant text-on-surface font-label inline-flex items-center justify-center gap-2">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">map</span>
+            <span data-design-text-token="label-lg" class="text-label-lg">Open in Maps</span>
+          </a>
+          <a href="tel:+919845077412" data-component-id="button-destructive" data-component-type="button" data-component-variant="destructive" class="min-h-[48px] px-4 py-3 rounded-md bg-error-bright text-on-error-bright font-label inline-flex items-center justify-center gap-2">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+            <span data-design-text-token="label-lg" class="text-label-lg">Call Driver</span>
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <!-- Consistent Receiver Bottom Navigation Bar -->
+    <nav aria-label="Receiver Navigation" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-surface-container-low border-t border-outline-variant px-2 py-1.5 grid grid-cols-3 gap-1 z-30">
+      <a href="../receiver-dashboard/ReceiverDashboard.html" class="flex flex-col items-center justify-center py-1.5 rounded-md text-on-surface-variant hover:text-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">shield_person</span>
+        <span data-design-text-token="label-sm" class="text-label-sm">Monitor</span>
+      </a>
+      <a href="../emergency-alert-details/EmergencyAlertDetails.html" class="flex flex-col items-center justify-center py-1.5 rounded-md text-primary bg-surface-container-high">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">notifications_active</span>
+        <span data-design-text-token="label-sm" class="text-label-sm">Alerts</span>
+      </a>
+      <a href="../user-profile/UserProfile.html" class="flex flex-col items-center justify-center py-1.5 rounded-md text-on-surface-variant hover:text-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+        <span data-design-text-token="label-sm" class="text-label-sm">Profile</span>
+      </a>
+    </nav>
+  </div>
+
+
+</body></html>

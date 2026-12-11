@@ -1,0 +1,193 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NAVISAFE — Emergency Message Preview</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="510f323f5769abdf===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#AEECFF',
+        'on-primary': '#003641',
+        'primary-container': '#00D8FF',
+        'on-primary-container': '#005A6C',
+        'secondary': '#B6C4FF',
+        'on-secondary': '#05297A',
+        'secondary-container': '#264191',
+        'on-secondary-container': '#9DB2FF',
+        'tertiary': '#FFDDA7',
+        'on-tertiary': '#422D00',
+        'tertiary-container': '#FEBA29',
+        'on-tertiary-container': '#6D4C00',
+        'error': '#FFB3AD',
+        'on-error': '#68000A',
+        'error-container': '#930013',
+        'on-error-container': '#FFDAD7',
+        'error-bright': '#DD3739',
+        'on-error-bright': '#060606',
+        'background': '#0C1322',
+        'on-background': '#DCE2F8',
+        'surface': '#0C1322',
+        'surface-dim': '#0C1322',
+        'surface-bright': '#32394A',
+        'surface-container-lowest': '#070E1D',
+        'surface-container-low': '#151B2B',
+        'surface-container': '#191F2F',
+        'surface-container-high': '#232A3A',
+        'surface-container-highest': '#2E3545',
+        'on-surface': '#DCE2F8',
+        'surface-variant': '#3C494D',
+        'on-surface-variant': '#BBC9CE',
+        'outline': '#859398',
+        'outline-variant': '#3C494D',
+        'inverse-surface': '#DCE2F8',
+        'inverse-on-surface': '#293041',
+        'inverse-primary': '#00687B',
+        'shadow': '#000000',
+        'scrim': '#000000',
+        'gps': '#4AE176',
+        'on-gps': '#003915',
+        'gps-container': '#005321',
+        'on-gps-container': '#6BFF8F',
+        'dead-reckoning': '#FFB690',
+        'on-dead-reckoning': '#552100',
+        'dead-reckoning-container': '#783200',
+        'on-dead-reckoning-container': '#FFDBCA',
+        'fusion': '#ADC6FF',
+        'on-fusion': '#002E6A',
+        'fusion-container': '#004395',
+        'on-fusion-container': '#D8E2FF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Ubuntu"', 'sans-serif'],
+        'label': ['"Ubuntu"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Space+Mono:wght@400;700&amp;family=Ubuntu:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-surface flex flex-col justify-between px-page-margin py-6 gap-5">
+    <!-- Contextual Header -->
+    <header class="flex items-center gap-3">
+      <a href="../emergency-sos-confirmation/EmergencySosConfirmation.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Go back" class="w-11 h-11 rounded-md bg-surface-container-high border border-outline-variant text-on-surface inline-flex items-center justify-center shrink-0">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">arrow_back</span>
+      </a>
+      <div>
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Emergency SMS Preview</h1>
+        <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Review before sending via phone SMS</p>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col gap-4">
+      <!-- Recipient Pill -->
+      <div class="rounded-lg bg-surface-container border border-outline-variant p-3.5 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA8yd3wDu-DruMOxm88oiq3ZK9dTCjfgNCVRm36qa1JmYW4hApwIxJJoJTPC4SDLxhDMRywNxOvkdLNo_GB5j0CEe15kX3bX25-fej8Wnj6hyRF7FgzU4deyArx1_KnS0pypax4cZp0SI2ls3yGZvGMcpruVTW-imVe8Zj8TRhkBwX8-GUaRBij2Cp4bqCglliEK740yVK6788StnciTyHWmDg2H6M02VSCHORfDRHmRBtV0lj1Lw" alt="Priya Mehta" class="w-10 h-10 rounded-full object-cover border border-primary/40" data-stitch-original-src="d731cbbd882867bf===../../images/avatar_contact.jpg">
+          <div>
+            <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Priya Mehta</p>
+            <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">+91 98450 11223</p>
+          </div>
+        </div>
+        <span data-design-text-token="label-sm" class="text-label-sm px-2.5 py-1 rounded-full bg-surface-container-high text-primary">SMS Draft</span>
+      </div>
+
+      <!-- SMS Body Preview Card -->
+      <article class="rounded-lg bg-surface-container-lowest border border-error/40 p-4 flex flex-col gap-3 shadow-lg">
+        <div class="flex items-center gap-2 pb-2 border-b border-outline-variant">
+          <span class="material-symbols-outlined text-error text-[20px]" aria-hidden="true">sos</span>
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-error">SOS – Vehicle Breakdown</h2>
+        </div>
+
+        <div class="font-mono text-mono-sm text-on-surface flex flex-col gap-2 leading-relaxed">
+          <p>Driver: Arjun Mehta (KA-01-MJ-4829)</p>
+          <p class="text-gps">Last Reliable GPS: 12.9716° N, 77.5946° E</p>
+          <p class="text-dead-reckoning">Est. Current Location: 12.9784° N, 77.6012° E</p>
+          <p>Last GPS Fix Time: 14:22:08 IST</p>
+          <p>Est. Uncertainty: ±42 m (Dead Reckoning)</p>
+          <p>Direction of Travel: 042° NE</p>
+          <p class="text-primary underline break-all">https://maps.google.com/?q=12.9784,77.6012</p>
+        </div>
+      </article>
+
+      <!-- Transparency Notice -->
+      <div role="region" aria-label="Manual SMS confirmation notice" data-component-id="banner-info" data-component-type="banner" data-component-variant="info" class="rounded-md bg-surface-container border border-outline-variant p-3.5 flex items-start gap-3">
+        <span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5" aria-hidden="true">info</span>
+        <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+          NAVISAFE does not send SMS automatically. Tapping below opens your Android Messages app with this text pre-filled so you can confirm sending.
+        </p>
+      </div>
+    </main>
+
+    <!-- Action Button -->
+    <footer class="flex flex-col gap-3">
+      <a href="../receiver-dashboard/ReceiverDashboard.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full min-h-[52px] px-6 py-3.5 rounded-md bg-primary-container text-on-primary-container font-label inline-flex items-center justify-center gap-2">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">sms</span>
+        <span data-design-text-token="label-lg" class="text-label-lg">Open SMS to Send</span>
+      </a>
+    </footer>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NAVISAFE — Welcome &amp; Role Selection</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="510f323f5769abdf===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#AEECFF',
+        'on-primary': '#003641',
+        'primary-container': '#00D8FF',
+        'on-primary-container': '#005A6C',
+        'secondary': '#B6C4FF',
+        'on-secondary': '#05297A',
+        'secondary-container': '#264191',
+        'on-secondary-container': '#9DB2FF',
+        'tertiary': '#FFDDA7',
+        'on-tertiary': '#422D00',
+        'tertiary-container': '#FEBA29',
+        'on-tertiary-container': '#6D4C00',
+        'error': '#FFB3AD',
+        'on-error': '#68000A',
+        'error-container': '#930013',
+        'on-error-container': '#FFDAD7',
+        'error-bright': '#DD3739',
+        'on-error-bright': '#060606',
+        'background': '#0C1322',
+        'on-background': '#DCE2F8',
+        'surface': '#0C1322',
+        'surface-dim': '#0C1322',
+        'surface-bright': '#32394A',
+        'surface-container-lowest': '#070E1D',
+        'surface-container-low': '#151B2B',
+        'surface-container': '#191F2F',
+        'surface-container-high': '#232A3A',
+        'surface-container-highest': '#2E3545',
+        'on-surface': '#DCE2F8',
+        'surface-variant': '#3C494D',
+        'on-surface-variant': '#BBC9CE',
+        'outline': '#859398',
+        'outline-variant': '#3C494D',
+        'inverse-surface': '#DCE2F8',
+        'inverse-on-surface': '#293041',
+        'inverse-primary': '#00687B',
+        'shadow': '#000000',
+        'scrim': '#000000',
+        'gps': '#4AE176',
+        'on-gps': '#003915',
+        'gps-container': '#005321',
+        'on-gps-container': '#6BFF8F',
+        'dead-reckoning': '#FFB690',
+        'on-dead-reckoning': '#552100',
+        'dead-reckoning-container': '#783200',
+        'on-dead-reckoning-container': '#FFDBCA',
+        'fusion': '#ADC6FF',
+        'on-fusion': '#002E6A',
+        'fusion-container': '#004395',
+        'on-fusion-container': '#D8E2FF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Ubuntu"', 'sans-serif'],
+        'label': ['"Ubuntu"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Space+Mono:wght@400;700&amp;family=Ubuntu:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-surface flex flex-col justify-between px-page-margin py-8 gap-6">
+    <!-- Top Brand Header -->
+    <header class="flex flex-col items-center text-center gap-4 pt-4">
+      <div class="w-20 h-20 rounded-xl bg-surface-container border border-primary/40 flex items-center justify-center shadow-lg">
+        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-label="NAVISAFE Logo">
+          <circle cx="24" cy="24" r="20" stroke="#00D8FF" stroke-width="2" stroke-dasharray="4 3"></circle>
+          <path d="M24 8L35 34L24 28L13 34L24 8Z" fill="#00D8FF" fill-opacity="0.2" stroke="#AEECFF" stroke-width="2" stroke-linejoin="round"></path>
+          <circle cx="24" cy="22" r="3" fill="#4AE176"></circle>
+        </svg>
+      </div>
+      <div class="flex flex-col gap-1.5">
+        <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface tracking-tight">NAVISAFE</h1>
+        <p data-design-text-token="title-md" class="font-title text-title-md text-primary">Navigate Beyond Signal.</p>
+      </div>
+      <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant text-pretty max-w-prose">
+        AI-powered GNSS-denied navigation and emergency location sharing. Seamless dead reckoning in tunnels paired with instant SMS breakdown assistance.
+      </p>
+    </header>
+
+    <!-- Role Selection Cards -->
+    <main class="flex flex-col gap-4">
+      <div class="flex items-center justify-between">
+        <h2 data-design-text-token="label-lg" class="text-label-lg text-on-surface-variant">Select your active role</h2>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary">v2.4 GNSS-DR</span>
+      </div>
+
+      <!-- Driver Mode Card (Selected by default) -->
+      <a href="../driver-dashboard/DriverDashboard.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-lg bg-surface-container-high border-2 border-primary p-5 flex items-start gap-4 transition-colors duration-state-change hover:bg-surface-bright focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        <div class="w-14 h-14 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[28px]" aria-hidden="true">directions_car</span>
+        </div>
+        <div class="flex-1 flex flex-col gap-1">
+          <div class="flex items-center justify-between gap-2">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Driver Mode</h3>
+            <span class="material-symbols-outlined text-primary text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+          </div>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+            Live GPS tracking, inertial dead reckoning in tunnels, sensor fusion, and one-tap SOS dispatch.
+          </p>
+          <div class="flex items-center gap-2 pt-1">
+            <span data-design-text-token="label-sm" class="text-label-sm text-gps">GPS</span>
+            <span class="text-outline">•</span>
+            <span data-design-text-token="label-sm" class="text-label-sm text-dead-reckoning">Dead Reckoning</span>
+            <span class="text-outline">•</span>
+            <span data-design-text-token="label-sm" class="text-label-sm text-error">SOS</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Emergency Contact Mode Card -->
+      <a href="../receiver-dashboard/ReceiverDashboard.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-lg bg-surface-container border border-outline-variant p-5 flex items-start gap-4 transition-colors duration-state-change hover:bg-surface-container-high hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        <div class="w-14 h-14 rounded-md bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[28px]" aria-hidden="true">shield_person</span>
+        </div>
+        <div class="flex-1 flex flex-col gap-1">
+          <div class="flex items-center justify-between gap-2">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Emergency Contact Mode</h3>
+            <span class="material-symbols-outlined text-outline text-[22px]" aria-hidden="true">radio_button_unchecked</span>
+          </div>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+            Receive breakdown alerts, inspect last GPS fixes, and view estimated driver position on map.
+          </p>
+          <div class="flex items-center gap-2 pt-1">
+            <span data-design-text-token="label-sm" class="text-label-sm text-secondary">SMS Receiver</span>
+            <span class="text-outline">•</span>
+            <span data-design-text-token="label-sm" class="text-label-sm text-primary">Live Map</span>
+          </div>
+        </div>
+      </a>
+    </main>
+
+    <!-- Bottom CTA -->
+    <footer class="flex flex-col gap-3 pb-2">
+      <a href="../driver-dashboard/DriverDashboard.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full min-h-[52px] px-6 py-3.5 rounded-md bg-primary-container text-on-primary-container font-label inline-flex items-center justify-center gap-2 transition-colors duration-state-change hover:bg-primary">
+        <span data-design-text-token="label-lg" class="text-label-lg">Get Started</span>
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+      </a>
+      <p data-design-text-token="label-sm" class="text-label-sm text-outline text-center">
+        Intelligent Navigation &amp; Emergency Assistance System
+      </p>
+    </footer>
+  </div>
+
+
+</body></html>
